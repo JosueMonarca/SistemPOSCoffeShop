@@ -1,0 +1,9 @@
+.settings/*
+target
+bin
+build
+dist
+*.log
+*.class
+.vscode/*
+.idea/*
